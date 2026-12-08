@@ -585,8 +585,8 @@ a| Yes (9.8)
 a| Yes (9.8)
 a| Yes (9.7)
 a| Yes (9.6 and 9.4)
-a| Yes (9.5)
-a| Yes (9.5)
+a| No
+a| No
 a| Yes (9.4)
 a| Yes (9.3)
 a| Yes (9.2)
