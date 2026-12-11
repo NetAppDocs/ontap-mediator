@@ -71,11 +71,6 @@ openssl ocsp -issuer csc-prod-chain-ONTAP-Mediator.pem -CAfile csc-prod-chain-ON
 
 . Verify the trust chain of the CSC and expiration dates against the local host: 
 +
-[source,cli]
-----
-openssl verify
-----
-+
 NOTE: The `openssl` version from the PATH must have a valid `cert.pem` (not self-signed).
 +
 [source,cli]
@@ -111,11 +106,6 @@ NOTE: `.tsr` files contain the time stamp response associated with the installer
 Your machine performs the verification locally. You do not need to access TSA servers.
 
 . Verify signatures against the key:  
-+
-[source,cli]
-----
-openssl -dgst -verify
-----
 +
 [source,cli]
 ----

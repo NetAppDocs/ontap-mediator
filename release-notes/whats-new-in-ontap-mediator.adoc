@@ -73,8 +73,8 @@ a| 1.9.1
 a| 
 * Support for RHEL: 
 ** Compatible: 8.9, 8.7, 8.6, 8.5, and 8.4.
-** Recommended: 9.5, 9.4, 9.2, 9.0, 8.10, and 8.8.
-* Support for Rocky Linux 9.5 and 8.10.
+** Recommended: 9.4, 9.2, 9.0, 8.10, and 8.8.
+* Support for Rocky Linux 8.10.
 * Adds new certificates for code signature verification.
 * Added support for skipping code signature checks using the `-skip-code-signature-check` flag.
 * The installer displays warnings when it detects expired code signature certificates.
@@ -84,7 +84,7 @@ a|
 * Support for RHEL: 
 ** Compatible: 8.9, 8.7, 8.6, 8.5, and 8.4.
 ** Recommended: 9.4, 9.2, 9.0, 8.10, and 8.8.
-* Support for Rocky Linux 9.5 and 8.10.
+* Support for Rocky Linux 8.10.
 * FIPS support for RHEL and Rocky Linux.
 * Added performance enhancements for larger scalability.
 * Improved filenames to simplify the setup of PKI-signed certificates.
